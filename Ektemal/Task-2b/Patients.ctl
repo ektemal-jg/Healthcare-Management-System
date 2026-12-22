@@ -1,0 +1,15 @@
+OPTIONS (SKIP=1)
+LOAD DATA
+INFILE 'Patients.csv'
+APPEND
+INTO TABLE clinic_user.Patients
+FIELDS TERMINATED BY ','
+OPTIONALLY ENCLOSED BY '"'
+TRAILING NULLCOLS
+(
+patient_id INTEGER EXTERNAL,
+patient_name CHAR,
+age INTEGER EXTERNAL,
+phone CHAR,
+diagnosis CHAR
+)

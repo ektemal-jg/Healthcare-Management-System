@@ -1,0 +1,5 @@
+mkdir D:\OracleBackup
+
+expdp clinic_user@XEPDB1 DIRECTORY=clinic_backup DUMPFILE=clinic_backup.dmp LOGFILE=clinic_export.log TABLES=Patients,Appointments
+
+impdp clinic_user@XEPDB1 PARFILE=restore_appointment.par

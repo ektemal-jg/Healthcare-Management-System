@@ -1,0 +1,7 @@
+type Patients.csv
+
+type Appointments.csv
+
+sqlldr userid=clinic_user@XEPDB1 control=Patients.ctl log=Patients.log
+
+sqlldr userid=clinic_user@XEPDB1 control=Appointments.ctl log=Appointments.log

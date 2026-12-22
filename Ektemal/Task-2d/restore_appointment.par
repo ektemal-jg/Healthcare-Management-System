@@ -1,0 +1,7 @@
+DIRECTORY=clinic_backup
+DUMPFILE=clinic_backup.dmp
+LOGFILE=clinic_import.log
+TABLES=Appointments
+CONTENT=DATA_ONLY
+TABLE_EXISTS_ACTION=APPEND
+QUERY=Appointments:"WHERE appointment_id = 2"

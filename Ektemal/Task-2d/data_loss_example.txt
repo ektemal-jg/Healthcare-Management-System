@@ -1,0 +1,5 @@
+THEORETICAL DEMONSTRATION ONLY - do not run against real data.
+
+DELETE FROM clinic_user.Appointments
+WHERE appointment_id = 2;
+COMMIT;

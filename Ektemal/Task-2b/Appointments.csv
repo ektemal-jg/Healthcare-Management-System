@@ -1,0 +1,4 @@
+appointment_id,patient_id,doctor_name,appointment_date,status
+1,1,Dr. Ahmed,06-DEC-26,Confirmed
+2,2,Dr. Fatima,07-DEC-26,Pending
+3,3,Dr. Ali,08-DEC-26,Confirmed
