@@ -1,0 +1,9 @@
+THEORETICAL DEMONSTRATION ONLY - do not run against real data.
+
+-- As CLINIC_OWNER
+DELETE FROM appointments;
+-- 25 rows deleted.
+COMMIT;
+
+SELECT COUNT(*) FROM appointments;
+-- 0

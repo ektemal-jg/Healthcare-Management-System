@@ -1,0 +1,10 @@
+INCOMPLETE EXCERPT FROM REPORT (ellipses are in the original; not runnable).
+
+INSERT INTO patients VALUES
+  (1001, 'Ahmed Al Balushi', 'M', '1985-03-12', '10234567', '9123 4501', 'ahmed.b@mail.om', 'Muscat', 'O+'),
+  (1002, 'Fatma Al Hinai', 'F', '1992-07-25', '10345678', '9234 5602', 'fatma.h@mail.om', 'Seeb', 'A+'),
+  ...;
+
+INSERT INTO appointments VALUES
+  (5001, 1001, 'Dr. Salim Al Harthy', 'General Medicine', '2026-10-05', 'Seasonal flu', 15.0, 'COMPLETED'),
+  ...;

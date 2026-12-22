@@ -1,0 +1,2 @@
+sqlldr userid=clinic_owner/<PASSWORD> control=patients.ctl log=patients.log
+sqlldr userid=clinic_owner/<PASSWORD> control=appointments.ctl log=appointments.log

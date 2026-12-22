@@ -1,0 +1,3 @@
+expdp clinic_owner/<PASSWORD> DIRECTORY=clinic_backup_dir DUMPFILE=clinic_backup.dmp LOGFILE=clinic_exp.log SCHEMAS=clinic_owner
+
+impdp clinic_owner/<PASSWORD> DIRECTORY=clinic_backup_dir DUMPFILE=clinic_backup.dmp LOGFILE=clinic_imp.log TABLES=appointments TABLE_EXISTS_ACTION=REPLACE
