@@ -1,0 +1,17 @@
+-- Additional command 1: change the user's password 
+ALTER USER CLINIC_USER 
+IDENTIFIED BY "<PASSWORD>"; 
+ 
+-- Additional command 2: lock the account 
+ALTER USER CLINIC_USER ACCOUNT LOCK; 
+ 
+-- Optional verification/re-enable command 
+ALTER USER CLINIC_USER ACCOUNT UNLOCK;
+
+SELECT USERNAME, PROFILE, ACCOUNT_STATUS 
+FROM DBA_USERS 
+WHERE USERNAME = 'CLINIC_USER'; 
+ 
+SELECT GRANTEE, GRANTED_ROLE 
+FROM DBA_ROLE_PRIVS 
+WHERE GRANTEE = 'CLINIC_USER';

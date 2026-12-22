@@ -1,0 +1,5 @@
+sqlldr CLINIC_OWNER/your_password control=patients.ctl 
+ 
+sqlldr CLINIC_OWNER/your_password control=appointments.ctl
+
+sqlldr CLINIC_OWNER/your_password control=patients.ctl skip=1

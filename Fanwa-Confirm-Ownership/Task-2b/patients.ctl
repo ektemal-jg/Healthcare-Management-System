@@ -1,0 +1,14 @@
+-- patients.ctl 
+LOAD DATA 
+INFILE 'patients.csv' 
+INTO TABLE PATIENTS 
+APPEND 
+FIELDS TERMINATED BY ',' 
+OPTIONALLY ENCLOSED BY '"' 
+( 
+  PATIENT_ID, 
+  PATIENT_NAME, 
+  AGE, 
+  GENDER, 
+  PHONE 
+)

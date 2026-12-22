@@ -1,0 +1,12 @@
+expdp CLINIC_OWNER/your_password 
+DIRECTORY=CLINIC_BACKUP 
+DUMPFILE=clinic_backup.dmp 
+LOGFILE=clinic_export.log 
+TABLES=PATIENTS,APPOINTMENTS
+
+impdp CLINIC_OWNER/your_password 
+DIRECTORY=CLINIC_BACKUP 
+DUMPFILE=clinic_backup.dmp 
+LOGFILE=clinic_import.log 
+TABLES=APPOINTMENTS 
+TABLE_EXISTS_ACTION=REPLACE
