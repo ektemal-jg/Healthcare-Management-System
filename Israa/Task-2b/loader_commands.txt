@@ -1,0 +1,1 @@
+sqlldr userid=hosp_admin/<PASSWORD>@XE control=patients.ctl log=patients.log

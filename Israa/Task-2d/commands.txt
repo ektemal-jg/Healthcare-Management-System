@@ -1,0 +1,3 @@
+THEORETICAL EXAMPLES - do not use on production data.
+expdp hosp_admin/<password>@XE DIRECTORY=dp_backup_dir DUMPFILE=hosp_backup.dmp LOGFILE=hosp_backup.log TABLES=patients,appointments
+impdp hosp_admin/<password>@XE DIRECTORY=dp_backup_dir DUMPFILE=hosp_backup.dmp LOGFILE=hosp_restore.log TABLES=patients,appointments TABLE_EXISTS_ACTION=APPEND
