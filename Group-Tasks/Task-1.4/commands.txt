@@ -1,0 +1,17 @@
+java -version
+
+javac –version
+
+   sqlplus –v
+
+     lsnrctl status
+
+tnsping XEPDB1
+
+dir "D:\Oracle\product\21c\ojdbc*.jar" /s /b
+
+copy "D:\Oracle\product\21c\dbhomeXE\jdbc\lib\ojdbc11.jar" .
+
+    javac -cp ojdbc11.jar ClinicConnection.java
+
+    java -cp ".;ojdbc11.jar" ClinicConnection
